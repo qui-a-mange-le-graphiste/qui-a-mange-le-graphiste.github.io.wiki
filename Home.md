@@ -1,7 +1,7 @@
 Bienvenue sur le wiki (comité de rédaction/édition) de Qui a mangé le graphiste?
 =======
 
-Avant toute modification voir <les règles de composition>
+Avant toute modification voir les règles de composition
 
 ToDo
 -------
