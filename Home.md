@@ -13,6 +13,7 @@ ToDo
 
 ### LogoTitre
 + à réaliser en texte ou svg (avec une préférence pour le texte), la contrainte principlae étant une adaptabilité à l'ensemble des dispositifs de lecture
++ LogoTitre à décliner en avatar
 
 Divers
 ------
