@@ -1,4 +1,4 @@
-Welcome to the qui-a-mange-le-graphiste.github.io wiki!
+Bienvenue sur le wiki (comité de rédaction/édition) de Qui a mangé le graphiste?
 =======
 
 Avant toute modification voir les règles de composition
