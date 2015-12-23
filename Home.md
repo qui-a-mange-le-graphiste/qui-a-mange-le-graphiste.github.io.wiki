@@ -1,0 +1,11 @@
+Welcome to the qui-a-mange-le-graphiste.github.io wiki!
+=======
+
+Avant toute modification voir les règles de composition
+
+Todo
+-------
++ edito
+    + Faire un point sur de ce que l'on appelle "bons graphistes"...
+    + Faire un point sur de nouveaux graphistes que sont standin, Raphaël Bastide...
+    + Faire un point sur l'espace fine qui n'est pas utilisé dans le titre de cette revue... `&#8239;`</p>
