@@ -3,7 +3,7 @@ Bienvenue sur le wiki (comité de rédaction/édition) de Qui a mangé le graphi
 
 Avant toute modification voir les règles de composition
 
-Todo
+ToDo
 -------
 + edito
     + Faire un point sur de ce que l'on appelle "bons graphistes"...
