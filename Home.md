@@ -7,8 +7,9 @@ ToDo
 -------
 
 ### Éditorial
-+ faire un point sur de ce que l'on appelle "bons graphistes"...
-+ faire un point sur de nouveaux graphistes que sont standin, Raphaël Bastide...
++ faire un listing de ces nouveaux graphistes
+   + OSP - http://osp.kitchen/
+   + Raphaël Bastide - http://raphaelbastide.com/
 + faire un point sur l'espace fine qui n'est pas utilisé dans le titre de cette revue... `&#8239;`</p>
 
 ### LogoTitre
