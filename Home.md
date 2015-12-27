@@ -16,7 +16,7 @@ ToDo
 + LogoTitre à décliner en avatar
 
 ### Colophon
-+ à écrire et à intégrer dans index.html
++ <del>à écrire et à intégrer dans index.html</del>
 
 Divers
 ------
